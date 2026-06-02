@@ -1,1 +1,3 @@
-README.md
+# Codex Learning Lab
+Learning Git and Codex workflow.
+Day 2 completed.
