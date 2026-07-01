@@ -1,0 +1,39 @@
+ 你以後可以直接在 Codex 裡(不是chat GPT)說：
+
+  請繼續上課
+
+  或更明確一點：
+
+  請依照 TODO.md 繼續 Day 10 Plugin Lifecycle
+
+  我會先讀目前的 README.md、TODO.md、Daily-Learning-Journal.md、專案檔案，接著照你的進度繼續教。
+  目前下一課是：
+
+  Day 10 Plugin Lifecycle
+  - add_action()
+  - add_filter()
+  - Plugin activation flow
+  - WordPress Hook concept
+
+  建議你每次開始可以說：
+
+  請執行 Daily-Beginning-SOP，然後繼續下一課
+
+  下課時再說：
+
+  請執行 Daily-Closing-SOP
+
+
+Daily-Closing-SOP
+
+
+pc-zeabur-wordpress/docs/Daily-Closing-SOP.md
+
+每日收工 SOP（固定流程）
+Step 1 更新 TODO.md
+
+把今天完成的項目移到：
+
+## Completed
+
+把下一次要做的事情放到：

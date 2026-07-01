@@ -1,0 +1,289 @@
+# Brian Learning Status  （提示詞＝請依照我的 LEARNING_STATUS.md 接續教學）
+
+Last Updated: 2026-06-07
+
+---
+
+# Current Goal
+
+建立可持續維護的 WordPress + GitHub + Codex + Zeabur 開發流程。
+
+最終目標：
+
+- WordPress 正式站
+- GitHub 版本管理
+- Codex 協作開發
+- Zeabur 自動部署
+- LINE / Telegram / KakaoTalk 整合
+- n8n 自動化
+
+---
+
+# Git Progress
+
+## Completed
+
+已學會：
+
+- git status
+- git add
+- git commit
+- git push
+- git pull
+- git clone
+- git fetch
+- git remote
+- git log
+- git init
+- .gitignore
+- .gitkeep
+
+---
+
+## Git Workflow Understanding
+
+工作流程：
+
+Working Directory
+↓ git add
+
+Staging Area
+↓ git commit
+
+Local Repository
+↓ git push
+
+GitHub Repository
+
+---
+
+## Key Concepts Learned
+
+### Commit ≠ Push
+
+git commit
+
+代表：
+
+存入本機倉庫
+
+git push
+
+代表：
+
+上傳到 GitHub
+
+---
+
+### Clone vs Pull
+
+git clone
+
+第一次下載專案
+
+git pull
+
+已有專案後同步更新
+
+---
+
+### Fetch vs Pull
+
+git fetch
+
+查看遠端狀態
+不修改本機
+
+git pull
+
+下載並合併
+
+---
+
+### .gitignore
+
+用途：
+
+告訴 Git 不要追蹤哪些檔案
+
+例如：
+
+*.log
+.env
+node_modules/
+
+---
+
+### .gitkeep
+
+用途：
+
+讓 Git 保留空資料夾
+
+Git 不追蹤空資料夾
+Git 只追蹤檔案
+
+---
+
+### 核心觀念
+
+檔案存在
+≠
+Git 追蹤它
+
+---
+
+## Real Merge Experience
+
+已完成：
+
+git fetch origin
+
+git pull origin main --allow-unrelated-histories
+
+git push -u origin main
+
+理解：
+
+本機與 GitHub 都有歷史時：
+
+先下載
+先比較
+先合併
+
+再推送
+
+不是直接覆蓋。
+
+---
+
+## Merge Strategies
+
+A + B
+
+= Merge
+
+本機覆蓋 GitHub
+
+= Force Push（危險）
+
+GitHub 覆蓋本機
+
+= Reset Hard
+
+---
+
+# Codex Progress
+
+已完成：
+
+- 安裝 Codex CLI
+- ChatGPT 登入
+- 基本使用
+- 專案切換
+- Git 整合
+
+理解：
+
+Codex 主要修改程式碼
+
+Git 負責版本管理
+
+GitHub 負責同步
+
+---
+
+# Zeabur Progress
+
+已了解：
+
+- GitHub 自動部署流程
+- WordPress 架構
+- MySQL
+- Redis
+
+待學習：
+
+- Production Deployment
+- Docker Workflow
+
+---
+
+# WordPress Progress
+
+已完成：
+
+- 基本 Plugin 結構
+- AI Helper Plugin 測試
+- GitHub Plugin Repository
+
+待學習：
+
+- 正式 Plugin 架構
+- Settings Page
+- REST API
+- Admin Menu
+
+---
+
+# Main Project
+
+pc-zeabur-wordpress
+
+GitHub：
+
+https://github.com/brianmp399-png/pc-zeabur-wordpress
+
+Current Status：
+
+- Git Initialized
+- GitHub Connected
+- README Created
+- PROJECT_CONTEXT Created
+- TODO Created
+- .gitignore Configured
+- Merge Completed
+- GitHub Synced
+
+Latest Main Commit：
+
+4243cfc
+
+---
+
+# Project Structure
+
+pc-zeabur-wordpress
+
+├── README.md
+├── PROJECT_CONTEXT.md
+├── TODO.md
+├── LEARNING_STATUS.md
+│
+├── assets/
+├── deployment/
+├── docs/
+├── notes/
+└── wordpress/
+
+---
+
+# Common Mistakes Already Experienced
+
+- 忘記 Push
+- Commit 後誤以為已上傳 GitHub
+- Git 與 GitHub 混淆
+- Pull 與 Clone 混淆
+- .gitignore 與 .gitkeep 混淆
+- Remote 未設定直接 Push
+
+---
+
+# Next Learning Step
+
+1. WordPress 專案標準結構
+2. Branch 工作流程
+3. GitHub Pull Request
+4. WordPress Plugin 正式架構
+5. Zeabur 自動部署
+6. Codex + GitHub 協作開發
